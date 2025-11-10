@@ -1,0 +1,38 @@
+{
+  "name": "novoffice",
+  "version": "0.1.0",
+  "description": "NovOffice - Modern, sovereign, open-source office suite ecosystem",
+  "keywords": [
+    "office-suite",
+    "open-source",
+    "productivity",
+    "sovereign",
+    "european",
+    "tasks",
+    "calendar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaShoto7/NovOffice.git"
+  },
+  "license": "MIT",
+  "author": "NovOffice Contributors",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:frontend": "cd frontend && npm run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

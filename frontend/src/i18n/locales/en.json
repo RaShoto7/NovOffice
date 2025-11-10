@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "NovOffice",
+    "tagline": "Modern Office Suite"
+  },
+  "auth": {
+    "login": "Sign In",
+    "logout": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "welcome": "Welcome back",
+    "loginDescription": "Sign in to access your workspace"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "newTask": "New Task",
+    "allTasks": "All Tasks",
+    "today": "Today",
+    "upcoming": "Upcoming",
+    "completed": "Completed",
+    "taskTitle": "Task title",
+    "taskDescription": "Description",
+    "dueDate": "Due date",
+    "priority": "Priority",
+    "status": "Status",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "priorities": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "statuses": {
+      "todo": "To Do",
+      "inProgress": "In Progress",
+      "completed": "Completed"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to NovOffice",
+    "tasksOverview": "Tasks Overview"
+  }
+}

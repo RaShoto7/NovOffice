@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "NovOffice",
+    "tagline": "Suite Bureautique Moderne"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "logout": "Se déconnecter",
+    "email": "Email",
+    "password": "Mot de passe",
+    "welcome": "Bon retour",
+    "loginDescription": "Connectez-vous pour accéder à votre espace de travail"
+  },
+  "tasks": {
+    "title": "Tâches",
+    "newTask": "Nouvelle Tâche",
+    "allTasks": "Toutes les tâches",
+    "today": "Aujourd'hui",
+    "upcoming": "À venir",
+    "completed": "Terminées",
+    "taskTitle": "Titre de la tâche",
+    "taskDescription": "Description",
+    "dueDate": "Date d'échéance",
+    "priority": "Priorité",
+    "status": "Statut",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "priorities": {
+      "low": "Basse",
+      "medium": "Moyenne",
+      "high": "Haute"
+    },
+    "statuses": {
+      "todo": "À faire",
+      "inProgress": "En cours",
+      "completed": "Terminée"
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue sur NovOffice",
+    "tasksOverview": "Aperçu des tâches"
+  }
+}
